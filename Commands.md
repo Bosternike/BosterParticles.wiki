@@ -1,6 +1,6 @@
 **>** Reload the plugin - `/bosterparticles reload`
 
-**>** List of particles - `/bosterparticles list [classes/extensions/particles]`
+**>** List - `/bosterparticles list [classes/extensions/particles]`
 
 **>** Set custom trail - `/bosterparticles set [user] [trail]`
 
