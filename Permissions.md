@@ -1,2 +1,3 @@
-Permission to use admin commands (/bosterparticles) - ###_**bosterparticles.commands.admin**_
-Permission to open GUI for another player - ###_**<gui_permission>.others**_ (command usage /<command> [player])
+**>** Permission to use admin commands (/bosterparticles) - `bosterparticles.commands.admin`
+
+**>** Permission to open GUI for another player - `<gui_permission>.others` (command usage `/<command> [player]`)
