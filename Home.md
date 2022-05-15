@@ -1,1 +1,1 @@
-Welcome to the BosterParticles wiki!
+Welcome to BosterParticles wiki!
